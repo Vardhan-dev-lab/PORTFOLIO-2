@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chari | Full Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+
+<div class="logo">CHARI.DEV</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#work">WORK</a>
+    <a href="#skills">EXPERTISE</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+</nav>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+
+<h1 class="hero-title">
+FULL STACK<br>DEVELOPER
+</h1>
+
+<div class="hero-sub">
+<p>
+Based in Bengaluru. I build scalable web applications focused on
+real-world usability, clean architecture, and modern experiences.
+</p>
+
+<div></div>
+
+<a href="#contact" class="availability-btn">Available for Opportunities</a>
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+<div class="section-label">ABOUT</div>
+
+<section class="about reveal">
+I am a Full Stack Developer focused on building practical web applications that solve real-world problems.
+My work involves developing responsive frontends, scalable backend systems, and structured databases that power complete digital products.
+I enjoy transforming ideas into functional applications, including Mealswala — a catering management platform demonstrating end-to-end development skills.
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<div id="work" class="section-label">SELECTED WORKS</div>
+
+<div class="project-grid">
+
+<a href="https://github.com/Vardhan-dev-lab/Mealswala" target="_blank" class="project-card reveal">
+<img src="images/mealswala_thumbnail.jpg" class="project-thumb">
+
+<h3>MEALSWALA</h3>
+
+<p>Full-stack catering platform with ordering workflow and admin management system.</p>
+
+<ul style="margin-top:15px;color:#888;font-size:.9rem;">
+<li>User authentication</li>
+<li>Order management</li>
+<li>Database backend</li>
+</ul>
+
+<div style="margin-top:20px;">
+<span class="tag">FULL STACK</span>
+<span class="tag">NODE.JS</span>
+<span class="tag">MONGODB</span>
+</div>
+
+<a href="https://github.com/Vardhan-dev-lab/student-data-analysis" target="_blank" class="project-card reveal">
+<img src="images/traffic_thumbnail.jpg" class="project-thumb">
+
+<h3>SMART TRAFFIC</h3>
+
+<p>Data-driven traffic analysis system designed to study congestion patterns and support smarter urban traffic decisions.</p>
+
+<ul style="margin-top:15px;color:#888;font-size:.9rem;">
+<li>Traffic data analysis</li>
+<li>Predictive logic</li>
+<li>Visualization models</li>
+</ul>
+
+<div style="margin-top:20px;">
+<span class="tag">PYTHON</span>
+<span class="tag">DATA ANALYSIS</span>
+</div>
+</a>
+
+</div>
+
+<!-- ================= SKILLS ================= -->
+<div id="skills" class="section-label">TECH STACK</div>
+<section class="skills-bento">
+
+<div class="bento-item reveal">
+<span>01</span>
+<h3>Backend Development</h3>
+<p>Building APIs, server logic, and database connections using Node.js.</p>
+</div>
+
+<div class="bento-item reveal">
+<span>02</span>
+<h3>Data Analysis</h3>
+<p>Analyzing datasets using Python and creating insights through practical projects.</p>
+</div>
+
+<div class="bento-item reveal">
+<span>03</span>
+<h3>Problem Solving</h3>
+<p>Debugging applications and improving code structure for better performance.</p>
+</div>
+
+<div class="bento-item reveal">
+<span>04</span>
+<h3>Frontend Development</h3>
+<p>Creating responsive user interfaces with modern layouts and clean design.</p>
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="section contact reveal">
+
+<h2>Contact Me</h2>
+
+<form id="contact-form" class="contact-form" onsubmit="sendEmail(event)">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit" class="btn">Send Message</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-col">
+            <div class="logo">CHARI<span class="dot">.</span>DEV</div>
+            <p>Full Stack Developer specializing in digital excellence and data-driven solutions.</p>
+        </div>
+        <div class="footer-col">
+            <h4>SITEMAP</h4>
+            <a href="#">Home</a>
+            <a href="#work">Work</a>
+            <a href="#skills">Stack</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+            <h4>SOCIAL</h4>
+            <a href="https://github.com/Vardhan-dev-lab" target="_blank">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+        <div class="footer-col">
+            <h4>LOCATION</h4>
+            <p>Bengaluru, Karnataka</p>
+            <p>India</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+    <p><strong>&copy; 2026 CHARI. All rights reserved.</strong></p>
+    <p>Built with Precision & Code.</p>
+</div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js">
+
+/* Reveal Animation */
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("active");
+    }
+  });
+},{threshold:0.1});
+
+document.querySelectorAll(".reveal")
+.forEach(el=>observer.observe(el));
+
+/* Hamburger Menu */
+const hamburger=document.getElementById("hamburger");
+const navLinks=document.getElementById("navLinks");
+
+hamburger.addEventListener("click",()=>{
+  navLinks.classList.toggle("active");
+});
+
+</script>
+
+</body>
+</html>
